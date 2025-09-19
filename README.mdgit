@@ -1,0 +1,2 @@
+"# RFC-food-stall-site"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/munaff-adahan/RFC-food-stall-site.gitgit push -u origin main
+"# RFC-food-stall-site"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/munaff-adahan/RFC-food-stall-site.gitgit push -u origin main
